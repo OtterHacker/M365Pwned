@@ -99,6 +99,9 @@ powershell.exe -STA -File .\MailPwned-GUI.ps1
 
 ## SharePwned-GUI.ps1
 
+## CLI version
+A CLI version developped by **Ethical-Kaizoku** can be found [here](https://github.com/Ethical-Kaizoku/SharePwned) 
+
 ### Overview
 
 WinForms GUI for enumerating, browsing, searching, previewing, and downloading files from SharePoint sites and OneDrive drives across the tenant.
